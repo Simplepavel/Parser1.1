@@ -22,10 +22,6 @@ size_t write_data(char *data, size_t size_chunk, size_t count_chunk, std::ofstre
     return 0;
 }
 
-bool is_valid(char t)
-{
-    return -127 <= t && t <= 128 && t != '\n' && t != '\t' && t != ' ';
-}
 
 bool post(std::ofstream &result, const std::string &url, std::string &fields)
 {
@@ -147,7 +143,7 @@ Parser_Tr *get_minimum(const std::string &filename) // получение тор
         part = contains.substr(left + 4, right - left - 4);
         Parser_Tr *new_elem = new Parser_Tr;
         bool flag = new_elem->parse(part); // где
-        if (new_elem->get_size() >= 1.0 && flag)
+        if (1.0 <= new_elem->get_size() && new_elem->get_size() <= 2.5 && flag)
         {
             all.push_back(new_elem);
         }
