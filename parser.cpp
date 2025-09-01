@@ -56,7 +56,6 @@ Parser_Tr *get_minimum(const std::string &filename) // получение тор
     std::string contains;
     contains.reserve(size);
     char k;
-    std::ofstream check("check.txt");
     while (file.peek() != EOF)
     {
         file >> k;

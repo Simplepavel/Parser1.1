@@ -15,8 +15,7 @@ bool convert_to_mp4(const std::string &input, const std::string &output)
         return false;
     }
 
-    std::string command = "ffmpeg -i " + input + " -codec copy -loglevel quiet -y -f mp4 " + output;
-
+    std::string command = "ffmpeg -i " + input + " -codec copy -loglevel error -y -f mp4 " + output;
     int result = std::system(command.c_str());
     if (result == 0)
     {

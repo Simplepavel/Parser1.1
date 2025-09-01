@@ -12,7 +12,7 @@
 #include <libtorrent/load_torrent.hpp>
 #include <libtorrent/torrent_status.hpp>
 
-const std::string to_save = "ToSave";
+const std::string to_save = "ToSave/";
 
 bool download(lt::session &s1, const std::string &filename, const std::string &output_name);
 void make_session(const std::string &filename);
