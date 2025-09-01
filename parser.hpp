@@ -1,6 +1,11 @@
 #include <string>
 #include <cstdlib>
 #include <iostream>
+#include <vector>
+#include <fstream>
+
+
+
 class Parser_Tr
 {
 private:
@@ -15,3 +20,5 @@ public:
     std::string& get_url() { return url; }
     bool operator<(const Parser_Tr& arvg) { return size < arvg.size;}
 };
+
+Parser_Tr *get_minimum(const std::string &filename);
